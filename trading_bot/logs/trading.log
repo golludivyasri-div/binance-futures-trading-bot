@@ -1,0 +1,28 @@
+2026-02-23 23:22:32,973 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-23 23:22:32,973 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-23 23:22:34,315 - ERROR - trading_bot - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-23 23:22:34,315 - ERROR - trading_bot - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-23 23:22:34,317 - ERROR - trading_bot - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-23 23:22:34,317 - ERROR - trading_bot - APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-23 23:23:44,731 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-23 23:23:44,731 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-23 23:23:45,844 - ERROR - trading_bot - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:23:45,844 - ERROR - trading_bot - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:23:45,845 - ERROR - trading_bot - APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:23:45,845 - ERROR - trading_bot - APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:26:39,713 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-23 23:26:39,713 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-23 23:26:41,049 - ERROR - trading_bot - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:26:41,049 - ERROR - trading_bot - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:26:41,050 - ERROR - trading_bot - APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:26:41,050 - ERROR - trading_bot - APIError(code=-2019): Margin is insufficient.
+2026-02-23 23:28:07,062 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-02-23 23:28:07,062 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-02-23 23:28:08,115 - ERROR - trading_bot - Error placing order: APIError(code=-4024): Limit price can't be lower than 61438.69.
+2026-02-23 23:28:08,115 - ERROR - trading_bot - Error placing order: APIError(code=-4024): Limit price can't be lower than 61438.69.
+2026-02-23 23:28:08,117 - ERROR - trading_bot - APIError(code=-4024): Limit price can't be lower than 61438.69.
+2026-02-23 23:28:08,117 - ERROR - trading_bot - APIError(code=-4024): Limit price can't be lower than 61438.69.
+2026-02-23 23:30:38,203 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 62000.0, 'timeInForce': 'GTC'}
+2026-02-23 23:30:38,203 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 62000.0, 'timeInForce': 'GTC'}
+2026-02-23 23:30:39,663 - INFO - trading_bot - Order response: {'orderId': 12498831642, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'rsua7miqnHI9iIrhgXTuFG', 'price': '62000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771869641803}
+2026-02-23 23:30:39,663 - INFO - trading_bot - Order response: {'orderId': 12498831642, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'rsua7miqnHI9iIrhgXTuFG', 'price': '62000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771869641803}
